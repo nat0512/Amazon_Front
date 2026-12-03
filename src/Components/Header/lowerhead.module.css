@@ -1,0 +1,9 @@
+.test{
+    display: flex;
+    background-color: #232f3e;
+    color: white;
+    gap: 10px;
+}
+.test li {
+   list-style: none;
+}
