@@ -2,7 +2,7 @@ import React, { useContext, useEffect, useState } from "react";
 import Layout from "../../Components/layout/Layout";
 import { db } from "../../Utility/Firebase";
 import { DataContext } from "../../Components/DataProvider/DataProvider";
-import classes from "./Orders.module.css";
+import classes from "./orders.module.css";
 import Singlecard from "../../Components/Single products/Singlecard";
 
 function Orders() {
